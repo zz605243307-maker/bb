@@ -1,0 +1,26 @@
+/* 商品卡片hover效果 */
+.product-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* 筛选区域样式 */
+.filter-section {
+    background-color: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+/* 集合表达式样式 */
+.expression {
+    font-style: italic;
+    color: #6c757d;
+    margin: 1rem 0;
+    padding: 1rem;
+    background-color: #e9ecef;
+    border-radius: 0.5rem;
+}
